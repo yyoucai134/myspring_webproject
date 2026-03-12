@@ -1,0 +1,12 @@
+target/  
+target/classes/  
+*.properties  
+*.yml  
+application-*.properties  
+application.yml  
+.idea/  
+*.iml  
+*.log  
+.classpath  
+.project  
+.settings/  
